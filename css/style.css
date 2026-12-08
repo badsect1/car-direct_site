@@ -764,6 +764,22 @@ button, input, select, textarea {
   margin-bottom: 0;
 }
 
+.deposit-protection-wrap {
+  margin: 10px 0 14px;
+}
+
+.deposit-protection-wrap:last-child {
+  margin-bottom: 0;
+}
+
+.deposit-protection-img {
+  width: 96px;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+}
+
 .footer-bottom {
   display: flex;
   flex-wrap: wrap;
