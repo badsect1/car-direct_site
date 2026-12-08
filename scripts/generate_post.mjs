@@ -492,7 +492,7 @@ async function generateArticle() {
         <p>※ 금융소비자는 해당 상품 또는 서비스에 대하여 설명을 받을 권리가 있습니다.</p>
         <p>※ 예금자보호법에 따라 예금보험공사가 보호하되, 보호한도는 본 은행에 있는 귀하의 모든 예금보호 대상 금융상품의 원금과 소정의 이자를 합하여 1인당 "최고 5천만원"이며, 5천만원을 초과하는 나머지 금액은 보호하지 않습니다.</p>
         <div class="deposit-protection-wrap">
-          <img src="/images/deposit_protection.jpg" alt="예금보험공사 보호금융상품 1인당 최고 1억원" class="deposit-protection-img" loading="lazy">
+          <img src="/images/deposit_protection.jpg" alt="예금보험공사 보호금융상품 1인당 최고 1억원" class="deposit-protection-img" width="72" style="width: 72px; max-width: 100%; height: auto; display: block; border-radius: 4px;" loading="lazy">
         </div>
       </div>
     </section>
