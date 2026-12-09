@@ -23,6 +23,10 @@ jobs:
         with:
           node-version: '22'
 
+      - name: 🔄 예약된 메인 메뉴 원복 확인 (2027-03-01 이후 자동 복귀)
+        run: |
+          node scripts/restore_main_nav.mjs
+
       - name: 🤖 AI SEO & GEO 자동차보험 전문 칼럼 자동 생성
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -33,7 +37,7 @@ jobs:
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add posts/ data/posts.json sitemap.xml
+          git add index.html posts/ data/posts.json sitemap.xml
           git commit -m "Auto: daily car-direct SEO/GEO post $(date +'%Y-%m-%d')" || exit 0
           git pull --rebase origin main
           git push origin main
